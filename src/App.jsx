@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBars, faRocket, faUserTie, faLaptopCode, faGlobe, faChartLine } from "@fortawesome/free-solid-svg-icons";
 import bgImage from "./assets/background-image.jpg";
-import Navbar from "./components/Header";
+import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Gallery from "./components/Gallery";
 import Process from "./components/Process";
@@ -29,9 +29,7 @@ export default function UniqueLanding() {
     { title: "Career Acceleration", desc: "Boost your professional journey.", icon: faRocket, emoji: "🚀" },
   ];
 
-  const processSteps = ["Apply", "Onboard", "Build", "Launch"];
-  const processEmojis = ["📝", "🎯", "⚙️", "🚀"];
-
+  
   return (
     <div
       className="font-montserrat text-white min-h-screen bg-no-repeat bg-cover bg-center relative overflow-x-hidden"
